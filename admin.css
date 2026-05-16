@@ -1,0 +1,36 @@
+
+form#form-video {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form#form-video input,
+form#form-video select,
+form#form-video textarea {
+  background: var(--gris);
+  border: 2px solid var(--rojo);
+  padding: 10px;
+  color: var(--blanco);
+}
+
+form#form-video button {
+  background: var(--rojo);
+  border: none;
+  padding: 12px;
+  color: var(--blanco);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#lista-videos {
+  padding: 20px;
+}
+
+.video-admin {
+  background: var(--gris);
+  border: 2px solid var(--rojo);
+  padding: 15px;
+  margin-bottom: 15px;
+}

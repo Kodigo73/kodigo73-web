@@ -1,0 +1,81 @@
+
+:root {
+  --negro: #0a0a0a;
+  --gris: #1a1a1a;
+  --rojo: #ff0033;
+  --blanco: #f2f2f2;
+  --fuente: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--negro);
+  color: var(--blanco);
+  font-family: var(--fuente);
+}
+
+header {
+  background: var(--gris);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--rojo);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 2px;
+  color: var(--rojo);
+}
+
+nav a {
+  color: var(--blanco);
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--rojo);
+}
+
+.btn-tema {
+  background: var(--rojo);
+  color: var(--blanco);
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-tema:hover {
+  background: #ff3355;
+}
+
+/* MODO GRIS */
+
+body.modo-gris {
+  background: #dcdcdc;
+  color: #111;
+}
+
+body.modo-gris header {
+  background: #c0c0c0;
+  border-bottom-color: #333;
+}
+
+body.modo-gris nav a {
+  color: #111;
+}
+
+body.modo-gris nav a:hover {
+  color: #444;
+}
+
+body.modo-gris .btn-tema {
+  background: #333;
+  color: #fff;
+}

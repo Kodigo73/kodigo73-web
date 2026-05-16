@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Kódigo73</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/notificaciones.css">
+</head>
+
+<body>
+  <header>
+    <h1>ADMIN</h1>
+    <nav>
+      <a href="../index.html">Inicio</a>
+      <a href="./feed.html">Feed</a>
+      <button id="toggle-tema" class="btn-tema">MODO GRIS</button>
+    </nav>
+  </header>
+
+  <form id="form-video">
+    <input type="text" id="titulo" placeholder="Título del vídeo">
+    <input type="file" id="archivo-video" accept="video/mp4">
+    <input type="file" id="archivo-miniatura" accept="image/*">
+
+    <select id="tipo">
+      <option value="batalla">Batalla</option>
+      <option value="artista">Artista</option>
+    </select>
+
+    <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+    <button type="submit">Subir Video</button>
+  </form>
+
+  <section id="lista-videos"></section>
+
+  <div id="notificaciones"></div>
+
+  <script type="module" src="../js/app.js"></script>
+  <script type="module" src="../js/admin.js"></script>
+</body>
+</html>
